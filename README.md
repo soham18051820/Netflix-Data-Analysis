@@ -116,7 +116,7 @@ Example:
 
 **Soham Badgujar**
 
-First-Year Artificial Intelligence & Data Science Engineering Student
+Third-Year Artificial Intelligence & Data Science Engineering Student
 
 Passionate about Data Science, Artificial Intelligence, Python Development, and Machine Learning.
 
